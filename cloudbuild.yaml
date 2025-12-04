@@ -1,0 +1,9 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: [ 'build', '-t', 'gcr.io/udemylangchaindevelopaiagents/ollama-gemma', '.' ]
+  # Optionally, specify a machine type with more memory
+  machineType: 'e2-standard-32' # For example, has 128GB of memory
+images:
+- 'gcr.io/udemylangchaindevelopaiagents/ollama-gemma'
+timeout: 1200s # Increase timeout for long builds, if needed (up to 4 hours in config, 1 hour with gcloud submit)
+
