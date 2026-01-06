@@ -9,12 +9,13 @@ ENV OLLAMA_DEBUG false
 ENV OLLAMA_KEEP_ALIVE -1
 
 #ENV MODEL gemma3:270m
-#RUN ollama serve & sleep 55555 && RUN ollama pull gemma2:9b
-#RUN ollama serve & sleep 55555 && RUN ollama pull gemma3:270m
-#RUN ollama serve & sleep 55555 && RUN ollama pull deepseek-r1:7b
-RUN ollama serve & sleep 55555 && RUN ollama pull nomic-embed-text
-#RUN ollama serve & sleep 55555 && RUN ollama pull all-minilm
-#RUN ollama pull "gemma3:270m" 
+#RUN ollama serve & sleep 55555 && ollama pull gemma2:9b
+#RUN ollama serve & sleep 55555 && ollama pull gemma3:270m
+#RUN ollama serve & sleep 55555 && ollama pull deepseek-r1:7b
+RUN ollama serve & sleep 60 && ollama pull nomic-embed-text
+#RUN ollama serve & sleep 55555 && ollama pull all-minilm
+#RUN ollama serve & sleep ollama pull deepseek-r1:1.5b
+RUN ollama serve & sleep 60 && ollama pull llama3.2:latest
 #RUN ollama pull "gpt-oss"  
 #RUN ollama pull "mistral-nemo:latest" 
 #RUN ollama pull "abedalswaity7/OlympicCoder"
