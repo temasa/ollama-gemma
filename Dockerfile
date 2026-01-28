@@ -14,8 +14,8 @@ ENV OLLAMA_KEEP_ALIVE -1
 #RUN ollama serve & sleep 55555 && ollama pull deepseek-r1:7b
 RUN ollama serve & sleep 60 && ollama pull nomic-embed-text
 #RUN ollama serve & sleep 55555 && ollama pull all-minilm
-#RUN ollama serve & sleep ollama pull deepseek-r1:1.5b
 RUN ollama serve & sleep 60 && ollama pull llama3.2:latest
+RUN ollama serve & sleep 60 && ollama pull deepseek-r1:1.5b
 #RUN ollama pull "gpt-oss"  
 #RUN ollama pull "mistral-nemo:latest" 
 #RUN ollama pull "abedalswaity7/OlympicCoder"
